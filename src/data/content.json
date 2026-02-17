@@ -1,0 +1,275 @@
+{
+  "hero": {
+    "title": {
+      "en": "We Build Digital Futures",
+      "ar": "نبني المستقبل الرقمي"
+    },
+    "subtitle": {
+      "en": "PyraFlow is a next-generation software house delivering cutting-edge web, mobile, and AI solutions that transform businesses.",
+      "ar": "بيرافلو هي شركة برمجيات من الجيل القادم تقدم حلولاً متطورة للويب والموبايل والذكاء الاصطناعي لتحويل الأعمال."
+    },
+    "cta": {
+      "en": "Get Started",
+      "ar": "ابدأ الآن"
+    },
+    "ctaSecondary": {
+      "en": "View Our Work",
+      "ar": "شاهد أعمالنا"
+    }
+  },
+  "nav": {
+    "home": { "en": "Home", "ar": "الرئيسية" },
+    "services": { "en": "Services", "ar": "خدماتنا" },
+    "portfolio": { "en": "Portfolio", "ar": "أعمالنا" },
+    "dashboard": { "en": "Dashboard", "ar": "لوحة التحكم" },
+    "about": { "en": "About", "ar": "من نحن" },
+    "contact": { "en": "Contact", "ar": "تواصل معنا" }
+  },
+  "services": {
+    "title": { "en": "Our Services", "ar": "خدماتنا" },
+    "subtitle": {
+      "en": "We deliver end-to-end digital solutions powered by the latest technologies.",
+      "ar": "نقدم حلولاً رقمية متكاملة مدعومة بأحدث التقنيات."
+    },
+    "items": [
+      {
+        "id": "web-dev",
+        "icon": "Globe",
+        "title": { "en": "Web Development", "ar": "تطوير الويب" },
+        "description": {
+          "en": "Modern, responsive websites and web applications built with React, Next.js, and cutting-edge frameworks.",
+          "ar": "مواقع وتطبيقات ويب حديثة ومتجاوبة مبنية باستخدام React وNext.js وأحدث الأطر البرمجية."
+        }
+      },
+      {
+        "id": "mobile-dev",
+        "icon": "Smartphone",
+        "title": { "en": "Mobile Development", "ar": "تطوير التطبيقات" },
+        "description": {
+          "en": "Cross-platform mobile apps for iOS and Android using React Native and Flutter with stunning UIs.",
+          "ar": "تطبيقات هاتف متعددة المنصات لـ iOS وAndroid باستخدام React Native وFlutter بواجهات مذهلة."
+        }
+      },
+      {
+        "id": "ai-ml",
+        "icon": "Brain",
+        "title": { "en": "AI & Machine Learning", "ar": "الذكاء الاصطناعي" },
+        "description": {
+          "en": "Intelligent solutions powered by machine learning, natural language processing, and computer vision.",
+          "ar": "حلول ذكية مدعومة بالتعلم الآلي ومعالجة اللغة الطبيعية والرؤية الحاسوبية."
+        }
+      },
+      {
+        "id": "cloud",
+        "icon": "Cloud",
+        "title": { "en": "Cloud Solutions", "ar": "حلول سحابية" },
+        "description": {
+          "en": "Scalable cloud infrastructure on AWS, Azure, and GCP with DevOps automation and CI/CD pipelines.",
+          "ar": "بنية تحتية سحابية قابلة للتوسع على AWS وAzure وGCP مع أتمتة DevOps وخطوط CI/CD."
+        }
+      },
+      {
+        "id": "ui-ux",
+        "icon": "Palette",
+        "title": { "en": "UI/UX Design", "ar": "تصميم واجهات المستخدم" },
+        "description": {
+          "en": "Beautiful, intuitive designs that delight users. From wireframes to pixel-perfect implementations.",
+          "ar": "تصاميم جميلة وبديهية تسعد المستخدمين. من الإطارات السلكية إلى التنفيذ المثالي."
+        }
+      },
+      {
+        "id": "consulting",
+        "icon": "LineChart",
+        "title": { "en": "Tech Consulting", "ar": "استشارات تقنية" },
+        "description": {
+          "en": "Strategic technology consulting to help businesses make informed decisions and optimize their tech stack.",
+          "ar": "استشارات تقنية استراتيجية لمساعدة الشركات على اتخاذ قرارات مدروسة وتحسين بنيتها التقنية."
+        }
+      }
+    ]
+  },
+  "portfolio": {
+    "title": { "en": "Our Portfolio", "ar": "أعمالنا" },
+    "subtitle": {
+      "en": "Explore our latest projects and see how we bring ideas to life.",
+      "ar": "استكشف أحدث مشاريعنا وشاهد كيف نحول الأفكار إلى واقع."
+    },
+    "projects": [
+      {
+        "id": "ecommerce",
+        "title": { "en": "ShopFlow E-Commerce", "ar": "متجر شوب فلو الإلكتروني" },
+        "description": {
+          "en": "A full-stack e-commerce platform with real-time inventory, payment integration, and admin dashboard.",
+          "ar": "منصة تجارة إلكترونية متكاملة مع إدارة مخزون فورية وتكامل الدفع ولوحة تحكم."
+        },
+        "tags": ["React", "Node.js", "MongoDB", "Stripe"],
+        "image": "/projects/ecommerce.jpg",
+        "color": "#FACC15"
+      },
+      {
+        "id": "health-app",
+        "title": { "en": "MediTrack Health App", "ar": "تطبيق ميديتراك الصحي" },
+        "description": {
+          "en": "Mobile health tracking application with AI-powered diagnostics and telemedicine features.",
+          "ar": "تطبيق تتبع صحي للهاتف مع تشخيصات مدعومة بالذكاء الاصطناعي وميزات الطب عن بُعد."
+        },
+        "tags": ["React Native", "Python", "TensorFlow", "Firebase"],
+        "image": "/projects/health.jpg",
+        "color": "#22C55E"
+      },
+      {
+        "id": "fintech",
+        "title": { "en": "PayStream Fintech", "ar": "باي ستريم للتقنية المالية" },
+        "description": {
+          "en": "Secure financial platform with blockchain integration, real-time analytics, and fraud detection.",
+          "ar": "منصة مالية آمنة مع تكامل البلوكتشين والتحليلات الفورية وكشف الاحتيال."
+        },
+        "tags": ["Next.js", "Solidity", "Web3", "PostgreSQL"],
+        "image": "/projects/fintech.jpg",
+        "color": "#3B82F6"
+      },
+      {
+        "id": "smart-home",
+        "title": { "en": "HomeSense IoT", "ar": "هوم سينس لإنترنت الأشياء" },
+        "description": {
+          "en": "IoT smart home platform with voice control, energy monitoring, and automated routines.",
+          "ar": "منصة منزل ذكي لإنترنت الأشياء مع التحكم الصوتي ومراقبة الطاقة والروتينات الآلية."
+        },
+        "tags": ["Flutter", "Go", "MQTT", "AWS IoT"],
+        "image": "/projects/smarthome.jpg",
+        "color": "#A855F7"
+      },
+      {
+        "id": "education",
+        "title": { "en": "LearnHub LMS", "ar": "منصة ليرن هب التعليمية" },
+        "description": {
+          "en": "Learning management system with video streaming, quizzes, certificates, and progress tracking.",
+          "ar": "نظام إدارة تعلم مع بث الفيديو والاختبارات والشهادات وتتبع التقدم."
+        },
+        "tags": ["Vue.js", "Django", "Redis", "Docker"],
+        "image": "/projects/education.jpg",
+        "color": "#F97316"
+      },
+      {
+        "id": "logistics",
+        "title": { "en": "RouteMax Logistics", "ar": "روت ماكس للخدمات اللوجستية" },
+        "description": {
+          "en": "AI-powered logistics optimization platform with fleet management and real-time GPS tracking.",
+          "ar": "منصة تحسين لوجستية مدعومة بالذكاء الاصطناعي مع إدارة الأسطول والتتبع الفوري بـ GPS."
+        },
+        "tags": ["Angular", "Spring Boot", "Kafka", "Kubernetes"],
+        "image": "/projects/logistics.jpg",
+        "color": "#EF4444"
+      }
+    ]
+  },
+  "dashboard": {
+    "title": { "en": "Dashboard Preview", "ar": "معاينة لوحة التحكم" },
+    "subtitle": {
+      "en": "A glimpse into our data-driven approach and the analytics dashboards we build.",
+      "ar": "لمحة عن نهجنا القائم على البيانات ولوحات التحليلات التي نبنيها."
+    },
+    "stats": [
+      { "label": { "en": "Projects Delivered", "ar": "مشاريع منجزة" }, "value": "50+", "change": "+12%" },
+      { "label": { "en": "Happy Clients", "ar": "عملاء سعداء" }, "value": "35+", "change": "+8%" },
+      { "label": { "en": "Team Members", "ar": "أعضاء الفريق" }, "value": "12", "change": "+3" },
+      { "label": { "en": "Technologies", "ar": "تقنيات مستخدمة" }, "value": "30+", "change": "+5" }
+    ],
+    "chartData": [
+      { "month": { "en": "Jan", "ar": "يناير" }, "projects": 3, "revenue": 15000 },
+      { "month": { "en": "Feb", "ar": "فبراير" }, "projects": 5, "revenue": 22000 },
+      { "month": { "en": "Mar", "ar": "مارس" }, "projects": 4, "revenue": 18000 },
+      { "month": { "en": "Apr", "ar": "أبريل" }, "projects": 7, "revenue": 31000 },
+      { "month": { "en": "May", "ar": "مايو" }, "projects": 6, "revenue": 28000 },
+      { "month": { "en": "Jun", "ar": "يونيو" }, "projects": 9, "revenue": 42000 }
+    ]
+  },
+  "about": {
+    "title": { "en": "About PyraFlow", "ar": "عن بيرافلو" },
+    "subtitle": {
+      "en": "A passionate team of developers, designers, and dreamers.",
+      "ar": "فريق شغوف من المطورين والمصممين والحالمين."
+    },
+    "story": {
+      "en": "PyraFlow was founded with a bold vision: to make world-class software accessible to businesses of all sizes. Starting as a small team of university friends, we've grown into a full-service software house that delivers innovative digital solutions. Our name represents the flow of innovation from the foundation up — like a pyramid, built strong and reaching for the sky.",
+      "ar": "تأسست بيرافلو برؤية جريئة: جعل البرمجيات عالمية المستوى في متناول الشركات بجميع أحجامها. بدأنا كفريق صغير من أصدقاء الجامعة، ونمونا لنصبح شركة برمجيات متكاملة الخدمات تقدم حلولاً رقمية مبتكرة. يمثل اسمنا تدفق الابتكار من الأساس — مثل الهرم، مبني بقوة ويصل إلى السماء."
+    },
+    "values": [
+      {
+        "title": { "en": "Innovation First", "ar": "الابتكار أولاً" },
+        "description": { "en": "We push boundaries with emerging technologies.", "ar": "نتخطى الحدود بالتقنيات الناشئة." },
+        "icon": "Lightbulb"
+      },
+      {
+        "title": { "en": "Quality Driven", "ar": "الجودة المحركة" },
+        "description": { "en": "Every line of code meets the highest standards.", "ar": "كل سطر كود يلبي أعلى المعايير." },
+        "icon": "Shield"
+      },
+      {
+        "title": { "en": "Client Focused", "ar": "التركيز على العميل" },
+        "description": { "en": "Your success is our ultimate measure.", "ar": "نجاحك هو مقياسنا الأسمى." },
+        "icon": "Heart"
+      },
+      {
+        "title": { "en": "Agile Mindset", "ar": "العقلية الرشيقة" },
+        "description": { "en": "Fast iteration, transparent communication.", "ar": "تكرار سريع وتواصل شفاف." },
+        "icon": "Zap"
+      }
+    ],
+    "team": [
+      {
+        "name": { "en": "Ahmed Hassan", "ar": "أحمد حسن" },
+        "role": { "en": "CEO & Co-Founder", "ar": "الرئيس التنفيذي والمؤسس المشارك" },
+        "avatar": "AH"
+      },
+      {
+        "name": { "en": "Sara Al-Rashid", "ar": "سارة الراشد" },
+        "role": { "en": "CTO & Co-Founder", "ar": "المديرة التقنية والمؤسسة المشاركة" },
+        "avatar": "SR"
+      },
+      {
+        "name": { "en": "Omar Khalil", "ar": "عمر خليل" },
+        "role": { "en": "Lead Developer", "ar": "المطور الرئيسي" },
+        "avatar": "OK"
+      },
+      {
+        "name": { "en": "Layla Noor", "ar": "ليلى نور" },
+        "role": { "en": "UI/UX Designer", "ar": "مصممة واجهات المستخدم" },
+        "avatar": "LN"
+      }
+    ]
+  },
+  "contact": {
+    "title": { "en": "Get In Touch", "ar": "تواصل معنا" },
+    "subtitle": {
+      "en": "Ready to start your next project? Let's build something amazing together.",
+      "ar": "مستعد لبدء مشروعك القادم؟ لنبني شيئاً مذهلاً معاً."
+    },
+    "form": {
+      "name": { "en": "Full Name", "ar": "الاسم الكامل" },
+      "email": { "en": "Email Address", "ar": "البريد الإلكتروني" },
+      "subject": { "en": "Subject", "ar": "الموضوع" },
+      "message": { "en": "Your Message", "ar": "رسالتك" },
+      "submit": { "en": "Send Message", "ar": "إرسال الرسالة" },
+      "success": { "en": "Message sent successfully!", "ar": "تم إرسال الرسالة بنجاح!" }
+    },
+    "info": {
+      "email": "hello@pyraflow.com",
+      "phone": "+20 100 123 4567",
+      "address": {
+        "en": "Cairo, Egypt",
+        "ar": "القاهرة، مصر"
+      }
+    }
+  },
+  "footer": {
+    "tagline": {
+      "en": "Building the future, one line of code at a time.",
+      "ar": "نبني المستقبل، سطراً برمجياً تلو الآخر."
+    },
+    "copyright": {
+      "en": "© 2026 PyraFlow. All rights reserved.",
+      "ar": "© 2026 بيرافلو. جميع الحقوق محفوظة."
+    }
+  }
+}
