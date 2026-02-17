@@ -1,27 +1,282 @@
+@import url("https://fonts.googleapis.com/css2?family=Asimovian&display=swap");
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@keyframes pulse-neon-soft {
+  0%, 100% {
+    box-shadow: 0 0 3px rgba(250, 204, 21, 0.35), 0 0 6px rgba(250, 204, 21, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 5px rgba(250, 204, 21, 0.45), 0 0 10px rgba(250, 204, 21, 0.25);
   }
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+/* ====================================================
+   PyraFlow – Global Styles
+   Neon Yellow themed, dark/light mode, RTL/LTR support
+   ==================================================== */
+
+@layer base {
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Default body styling with smooth theme transition */
+  body {
+    @apply bg-light-100 dark:bg-dark-900 text-gray-900 dark:text-white;
+    transition: background-color 0.7s ease, color 0.7s ease;
+  }
+
+  /* RTL support: when html dir="rtl", flip layout defaults */
+  html[dir="rtl"] body {
+    direction: rtl;
+    text-align: right;
+  }
+
+  /* Selection highlight in neon */
+  ::selection {
+    background-color: rgba(250, 204, 21, 0.3);
+    color: inherit;
+  }
+
+  /* Custom scrollbar for dark mode */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 dark:bg-dark-600 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-400 dark:bg-dark-500;
+  }
+}
+
+@layer components {
+  /* Glossy card surface effect */
+  .glossy-card {
+    @apply relative overflow-hidden;
+  }
+  .glossy-card::before {
+    content: "";
+    @apply absolute inset-0 bg-gradient-to-b from-white/10 to-transparent pointer-events-none rounded-2xl;
+  }
+
+  /* Neon text glow */
+  .neon-text {
+    text-shadow: 0 0 10px rgba(250, 204, 21, 0.5), 0 0 20px rgba(250, 204, 21, 0.3),
+      0 0 40px rgba(250, 204, 21, 0.1);
+  }
+
+  /* Neon border glow */
+  .neon-border {
+    box-shadow: 0 0 5px rgba(250, 204, 21, 0.2), 0 0 10px rgba(250, 204, 21, 0.1),
+      inset 0 0 5px rgba(250, 204, 21, 0.05);
+  }
+
+  /* Glow card border – animated gradient border on hover */
+  .glow-card-border {
+    position: relative;
+  }
+  .glow-card-border::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(90deg, transparent, rgba(250, 204, 21, 0.3), transparent);
+    background-size: 300% 100%;
+    animation: border-sweep 6s linear infinite;
+    -webkit-mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    pointer-events: none;
+  }
+  .glow-card-border:hover::before {
+    opacity: 1;
+  }
+
+  /* Glow border wrapper for utility component */
+  .glow-border-wrapper {
+    position: relative;
+  }
+  .glow-border-wrapper::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: var(--glow-radius, 1rem);
+    background: conic-gradient(from 0deg, transparent, #FACC15, transparent, transparent);
+    animation: spin var(--glow-speed, 6s) linear infinite;
+    opacity: 0.4;
+    z-index: -1;
+  }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
+
+  /* Perspective container for 3D transforms */
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  /* Preserve-3d for children */
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  /* Backface hidden for card flips */
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+
+  /* Hide scrollbar for horizontal scroll-snap */
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Smooth hover transforms - performance optimized */
+  .smooth-hover {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform;
+  }
+  .smooth-hover:hover {
+    transform: translateY(-4px);
+  }
+
+  /* Smooth scale on hover */
+  .scale-hover {
+    transition: transform 0.3s ease;
+    will-change: transform;
+  }
+  .scale-hover:hover {
+    transform: scale(1.02);
+  }
+
+  /* Fade in animation */
+  .fade-in-up {
+    animation: fadeInUp 0.6s ease-out forwards;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* GPU acceleration hint for smooth animations */
+  .gpu-accelerated {
+    transform: translateZ(0);
+    will-change: transform;
+  }
+}
+
+/* ====================================================
+   MARQUEE — Infinite seamless loop (works in LTR & RTL)
+   ==================================================== */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 45s linear infinite;
+}
+.marquee-content {
+  display: flex;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+@keyframes marquee-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ====================================================
+   SCROLL CODE COMPILATION — animated code background
+   ==================================================== */
+.code-compilation-bg {
+  position: relative;
+  overflow: hidden;
+}
+.code-line {
+  font-family: "Fira Code", monospace;
+  font-size: 11px;
+  line-height: 1.6;
+  white-space: nowrap;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.code-line.error {
+  color: #ef4444;
+  text-decoration: wavy underline #ef4444;
+}
+.code-line.resolved {
+  color: #22c55e;
+  text-decoration: none;
+}
+.code-line.neutral {
+  color: rgba(156, 163, 175, 0.3);
+}
+
+/* ====================================================
+   CLIMB TIMELINE — gradient darkening on ascent
+   ==================================================== */
+.climb-section {
+  position: relative;
+}
+.climb-section::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to top, rgba(250,204,21,0.1), rgba(250,204,21,0.5));
+  transform: translateX(-50%);
+}
+
+/* ====================================================
+   CHOOSE PATH — Entry screen
+   ==================================================== */
+.path-card {
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.3s ease;
+  will-change: transform;
+}
+.path-card:hover {
+  transform: translateY(-6px);
+}
+.path-card::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: 1rem;
+  background: linear-gradient(135deg, transparent, rgba(250, 204, 21, 0.2), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: -1;
+}
+.path-card:hover::after {
+  opacity: 1;
 }
